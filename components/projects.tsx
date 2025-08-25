@@ -57,6 +57,15 @@ export default function Projects() {
       github: "#",
       demo: "#",
     },
+    {
+      title: "Dizi Cashier App",
+      description: "A responsive cashier application built with Flutter.",
+      image: "/images/diziapp.jpeg?height=400&width=600",
+      category: "mobile",
+      technologies: ["Flutter", "Dart"],
+      github: "#",
+      demo: "#",
+    },
   ]
 
   const filteredProjects = filter === "all" ? projects : projects.filter((project) => project.category === filter)

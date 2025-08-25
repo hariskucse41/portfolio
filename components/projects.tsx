@@ -59,7 +59,7 @@ export default function Projects() {
     },
     {
       title: "Dizi Cashier App",
-      description: "A responsive cashier application built with Flutter.",
+      description: "A team work with Dizi cashier app,implement some features like(Sale Quotation,Sale return,Courier Details, Reports etc).",
       image: "/images/diziapp.jpeg?height=400&width=600",
       category: "mobile",
       technologies: ["Flutter", "Dart"],

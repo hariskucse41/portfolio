@@ -11,10 +11,10 @@ export default function Experience() {
       period: "23-02-2025 - Present",
       location: "Uttara, Dhaka, Bangladesh",
       description: [
-        "Recently completed a project of E-learning system using NextJS, ASP.NET and SQL server",
+        "Building Flutter and Dart apps including E-Saline, Compliant App, Compliant Visitor App, Compliant Handset App, Taskmaster, and Stock Controller NAV",
+        "Using Flutter packages such as BLoC, Provider, Dio, Hive, GetIt, GoRouter, Connectivity Plus, and Flutter Secure Storage",
         "Developing web applications using React, NextJS, AngularJS, ASP.NET, and SQL Server",
         "Collaborating with cross-functional teams to define, design, and ship new features",
-        "Implementing responsive design and ensuring cross-browser compatibility",
         "Participating in code reviews and providing constructive feedback to other developers",
       ],
     },

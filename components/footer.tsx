@@ -18,7 +18,7 @@ export default function Footer() {
             </Link>
 
             <p className="text-gray-600 dark:text-gray-400 mt-2 max-w-md">
-              A passionate software engineer specializing in full-stack development.
+              A passionate software engineer specializing in full-stack web development and Flutter mobile apps.
             </p>
           </div>
 

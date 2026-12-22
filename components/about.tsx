@@ -77,8 +77,8 @@ export default function About() {
                   <CodeIcon className="h-8 w-8 text-primary" />
                 </div>
                 <h3 className="text-xl font-semibold mb-2">Expertise</h3>
-                <p className="text-gray-600 dark:text-gray-400 mb-4">Full-Stack Development</p>
-                <p className="text-gray-700 dark:text-gray-300 font-medium">Web & Mobile Applications</p>
+                <p className="text-gray-600 dark:text-gray-400 mb-4">Full-Stack & Flutter</p>
+                <p className="text-gray-700 dark:text-gray-300 font-medium">Web, Dart & Mobile Applications</p>
               </div>
             </CardContent>
           </Card>
@@ -101,9 +101,11 @@ export default function About() {
               in creating efficient and user-friendly applications.
             </p>
             <p className="text-gray-600 dark:text-gray-400">
-              Currently, I am working as a Junior Software Engineer at ByteCode, where I contribute to developing
-              innovative solutions using various technologies. I am constantly learning and expanding my skill set to
-              stay updated with the latest trends in the tech industry.
+              Currently, I am working as a Junior Software Engineer at ByteCode, where I build web applications and
+              Flutter mobile products in Dart. Recent work includes E-Saline, the Compliant tablet, visitor, and
+              handset apps, Taskmaster, and Stock Controller NAV, using packages such as BLoC, Dio, Hive, GetIt, and
+              GoRouter. I am constantly learning and expanding my skill set to stay updated with the latest trends in
+              the tech industry.
             </p>
           </CardContent>
         </Card>

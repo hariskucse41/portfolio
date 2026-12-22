@@ -62,8 +62,8 @@ export default function Hero() {
             </h2>
 
             <p className="text-gray-600 dark:text-gray-400 mb-8 max-w-lg">
-              A passionate software engineer specializing in full-stack development with expertise in various
-              programming languages and frameworks.
+              A passionate software engineer building full-stack web apps and Flutter mobile products with Dart,
+              including E-Saline, Compliant, Taskmaster, and warehouse tools.
             </p>
 
             <div className="flex flex-wrap gap-4 mb-8">

@@ -15,7 +15,8 @@ const fontSans = FontSans({
 
 export const metadata: Metadata = {
   title: "Asif Mehedi Haris | Software Engineer",
-  description: "Portfolio of Asif Mehedi Haris, Junior Software Engineer at ByteCode",
+  description:
+    "Portfolio of Asif Mehedi Haris, Junior Software Engineer at ByteCode. Full-stack web development and Flutter/Dart mobile apps.",
 }
 
 export default function RootLayout({

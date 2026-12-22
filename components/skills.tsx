@@ -12,6 +12,7 @@ export default function Skills() {
   const skillCategories = {
     languages: [
       { name: "JavaScript", level: 70, color: "primary" as const },
+      { name: "Dart", level: 85, color: "success" as const },
       { name: "Python", level: 60, color: "success" as const },
       { name: "C++", level: 70, color: "secondary" as const },
       { name: "C#", level: 70, color: "primary" as const },
@@ -37,11 +38,19 @@ export default function Skills() {
     ],
     tools: [
       { name: "Git", level: 90, color: "success" as const },
+      { name: "Flutter", level: 85, color: "primary" as const },
+      { name: "BLoC", level: 80, color: "success" as const },
+      { name: "Provider", level: 80, color: "primary" as const },
+      { name: "Dio", level: 80, color: "warning" as const },
+      { name: "Hive", level: 80, color: "secondary" as const },
+      { name: "GetIt", level: 78, color: "primary" as const },
+      { name: "GoRouter", level: 78, color: "success" as const },
+      { name: "Connectivity Plus", level: 80, color: "warning" as const },
+      { name: "Flutter Secure Storage", level: 78, color: "secondary" as const },
       { name: "Figma", level: 75, color: "warning" as const },
       { name: "Arduino", level: 70, color: "secondary" as const },
       { name: "Postman", level: 85, color: "warning" as const },
-      { name: "Flutter", level: 65, color: "primary" as const },
-      { name: "WordPress",level: 80, color: "primary" as const },
+      { name: "WordPress", level: 80, color: "primary" as const },
       { name: "Shopify", level: 70, color: "secondary" as const },
     ],
   }
@@ -149,6 +158,7 @@ export default function Skills() {
         <div className="flex flex-wrap justify-center gap-2">
           {[
             "JavaScript",
+            "Dart",
             "Python",
             "C++",
             "C#",
@@ -167,11 +177,20 @@ export default function Skills() {
             ".NET",
             "MongoDB",
             "MySQL",
+            "SQL Server",
             "Git",
+            "Flutter",
+            "BLoC",
+            "Provider",
+            "Dio",
+            "Hive",
+            "GetIt",
+            "GoRouter",
+            "Connectivity Plus",
+            "Flutter Secure Storage",
             "Figma",
             "Arduino",
             "Postman",
-            "Flutter",
             "WordPress",
             "Shopify",
           ].map((skill, index) => (
@@ -199,19 +218,19 @@ export default function Skills() {
         className="mt-16 grid grid-cols-2 md:grid-cols-4 gap-4"
       >
         <div className="text-center p-4 bg-white dark:bg-gray-800 rounded-lg shadow-sm">
-          <div className="text-2xl font-bold text-green-600">5+</div>
+          <div className="text-2xl font-bold text-green-600">4+</div>
           <div className="text-sm text-gray-600 dark:text-gray-400">Expert Level</div>
         </div>
         <div className="text-center p-4 bg-white dark:bg-gray-800 rounded-lg shadow-sm">
-          <div className="text-2xl font-bold text-blue-600">9+</div>
+          <div className="text-2xl font-bold text-blue-600">14+</div>
           <div className="text-sm text-gray-600 dark:text-gray-400">Advanced Level</div>
         </div>
         <div className="text-center p-4 bg-white dark:bg-gray-800 rounded-lg shadow-sm">
-          <div className="text-2xl font-bold text-yellow-600">7+</div>
+          <div className="text-2xl font-bold text-yellow-600">17+</div>
           <div className="text-sm text-gray-600 dark:text-gray-400">Intermediate</div>
         </div>
         <div className="text-center p-4 bg-white dark:bg-gray-800 rounded-lg shadow-sm">
-          <div className="text-2xl font-bold text-purple-600">27+</div>
+          <div className="text-2xl font-bold text-purple-600">36+</div>
           <div className="text-sm text-gray-600 dark:text-gray-400">Total Skills</div>
         </div>
       </motion.div>
